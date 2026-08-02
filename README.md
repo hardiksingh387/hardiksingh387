@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Hardik Singh 👋
 
-<!--
-**hardiksingh387/hardiksingh387** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science & Engineering Student @ GNIOT
 
-Here are some ideas to get you started:
+💻 Currently Learning
+- C Programming
+- Computer Science Fundamentals
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Goals
+- Master C & C++
+- Learn Data Structures & Algorithms
+- Build Real-World Projects
+- Learn Full-Stack Web Development
+- Become a Software Engineer
+
+## 📚 Current Focus
+- C Programming
+- Problem Solving
+- Strengthening CS Fundamentals
+
+## 🌱 Learning Journey
+I believe in learning by building. This GitHub profile will document my journey throughout my B.Tech, from beginner to software engineer.
+
+---
+⭐ Thanks for visiting my profile!
