@@ -4,10 +4,11 @@
 
 💻 Currently Learning
 - C Programming
+- Python
 - Computer Science Fundamentals
 
 🚀 Goals
-- Master C & C++
+- Master Python, C & C++
 - Learn Data Structures & Algorithms
 - Build Real-World Projects
 - Learn Full-Stack Web Development
@@ -15,6 +16,7 @@
 
 ## 📚 Current Focus
 - C Programming
+- Python
 - Problem Solving
 - Strengthening CS Fundamentals
 
