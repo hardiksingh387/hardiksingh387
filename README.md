@@ -1,27 +1,13 @@
-# Hi, I'm Hardik Singh 👋
+### Hardik Singh
 
-🎓 B.Tech Computer Science & Engineering Student @ GNIOT
+First-year B.Tech Computer Science & Engineering student focused on **C, Python, and CS fundamentals**.
 
-💻 Currently Learning
-- C Programming
-- Python
-- Computer Science Fundamentals
+- **Currently Practicing:** Problem solving, pointers, memory management, and Data Structures in C
+- **Currently Learning:** Python backend fundamentals & clean software engineering practices
 
-🚀 Goals
-- Master Python, C & C++
-- Learn Data Structures & Algorithms
-- Build Real-World Projects
-- Learn Full-Stack Web Development
-- Become a Software Engineer
+#### Pinned Work
+- **[ELENQ](https://github.com/hardiksingh387/ELENQ)** ([Live Demo](https://elenq.onrender.com)) — Multi-model AI verification engine with adaptive query routing, model debate, and web evidence separation.
+- **[C-Programming](https://github.com/hardiksingh387/C-Programming)** — Organized C programs covering loops, recursion, arrays, pointers, structures, and file handling.
 
-## 📚 Current Focus
-- C Programming
-- Python
-- Problem Solving
-- Strengthening CS Fundamentals
-
-## 🌱 Learning Journey
-I believe in learning by building. This GitHub profile will document my journey throughout my B.Tech, from beginner to software engineer.
-
----
-⭐ Thanks for visiting my profile!
+#### Connect
+- GitHub: [github.com/hardiksingh387](https://github.com/hardiksingh387)
